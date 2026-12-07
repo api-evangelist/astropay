@@ -72,7 +72,7 @@ AstroPay is a Uruguay-founded fintech and electronic money institution offering 
 
 Everything profiled for AstroPay is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/astropay/](https://apis.io/providers/astropay/)** — or go straight to one of the APIs or properties below.
 
-### APIs (20)
+### APIs (63)
 
 - [AstroPay Payments API](https://apis.io/apis/astropay/astropay-payments-api/) — Core Payments API on the AstroPay platform for creating, retrieving, and managing payment transactions across the AstroPay wallet network and supported…
 - [AstroPay Payout API](https://apis.io/apis/astropay/astropay-payout-api/) — Payout API on the AstroPay platform for sending funds to AstroPay wallets, bank accounts, and other supported destinations. Used for marketplace seller…
@@ -94,16 +94,84 @@ Everything profiled for AstroPay is published on APIs.io rather than in this rep
 - [AstroPay Transaction Report API](https://apis.io/apis/astropay/astropay-transaction-report-api/) — Transaction Report API exposing merchant balance and transaction export endpoints for reconciliation, accounting, and reporting across both the Accept…
 - [AstroPay Webhooks](https://apis.io/apis/astropay/astropay-webhooks/) — Platform-wide webhook callback system for AstroPay. Webhooks are signed and delivered for asynchronous payment, payout, card, wallet-on-file, and account…
 - [AstroPay E-Commerce Plugins](https://apis.io/apis/astropay/astropay-ecommerce-plugins/) — Pre-built integrations that drop AstroPay acceptance into popular e-commerce platforms without custom development. Shopify is the first supported platform,…
+- [AstroPay Applicants API](https://apis.io/apis/astropay/astropay-applicants-api/) — Operations for managing Applicants
+- [AstroPay Applications API](https://apis.io/apis/astropay/astropay-applications-api/) — Search and retrieve application data
+- [AstroPay Assessment webhooks API](https://apis.io/apis/astropay/astropay-assessment-webhooks-api/) — Outbound webhooks Bob sends to partner-built assessment providers.
+- [AstroPay Assessments API](https://apis.io/apis/astropay/astropay-assessments-api/) — Partner endpoints to fetch assessment context, push package catalogs, and report status or results.
+- [AstroPay Attendance API](https://apis.io/apis/astropay/astropay-attendance-api/) — Access attendance entries
+- [AstroPay Background check webhooks API](https://apis.io/apis/astropay/astropay-background-check-webhooks-api/) — Outbound webhooks Bob sends to partner-built background check providers.
+- [AstroPay Background checks API](https://apis.io/apis/astropay/astropay-background-checks-api/) — Partner endpoints to fetch check context, push package catalogs, and report status or results.
+- [AstroPay Calendar events API](https://apis.io/apis/astropay/astropay-calendar-events-api/) — Operations for managing Calendar events
+- [AstroPay Candidates API](https://apis.io/apis/astropay/astropay-candidates-api/) — Search and retrieve candidate data
+- [AstroPay Connection API](https://apis.io/apis/astropay/astropay-connection-api/) — Verify Retirement Partners API reachability for the authenticated caller.
+- [AstroPay Custom Tables API](https://apis.io/apis/astropay/astropay-custom-tables-api/) — Operations for custom table metadata and entries
+- [AstroPay Deductions API](https://apis.io/apis/astropay/astropay-deductions-api/) — List, create, and update employee deductions. Changes apply from the next pay cycle.
+- [AstroPay Docs Webhooks API](https://apis.io/apis/astropay/astropay-docs-webhooks-api/) — Webhook events for document-related operations
+- [AstroPay Documents API](https://apis.io/apis/astropay/astropay-documents-api/) — Operations for managing documents in Bob
+- [AstroPay Employee data Webhooks API](https://apis.io/apis/astropay/astropay-employee-data-webhooks-api/) — Webhook events for employee and table entry operations
+- [AstroPay Employee Tables API](https://apis.io/apis/astropay/astropay-employee-tables-api/) — Operations for employee tables (work, employment, lifecycle, salaries, equities, variable, training, bank accounts)
+- [AstroPay Employees API](https://apis.io/apis/astropay/astropay-employees-api/) — Payroll-relevant employee census fields fetched in batches by Bob employee ID.
+- [AstroPay Employers API](https://apis.io/apis/astropay/astropay-employers-api/) — Operations for managing Employers
+- [AstroPay Goals API](https://apis.io/apis/astropay/astropay-goals-api/) — Operations for managing Goal Types, Goals, and Key Results
+- [AstroPay Interviews & Evaluations API](https://apis.io/apis/astropay/astropay-interviews-evaluations-api/) — Search and retrieve interviews & evaluations data
+- [AstroPay Job ads API](https://apis.io/apis/astropay/astropay-job-ads-api/) — The Job ads API from AstroPay, for job ads.
+- [AstroPay Job catalog API](https://apis.io/apis/astropay/astropay-job-catalog-api/) — The Job catalog API from AstroPay, for job catalog.
+- [AstroPay Job Openings API](https://apis.io/apis/astropay/astropay-job-openings-api/) — Search and retrieve job opening data
+- [AstroPay Metadata API](https://apis.io/apis/astropay/astropay-metadata-api/) — Operations for company lists, fields, and metadata
+- [AstroPay Offers API](https://apis.io/apis/astropay/astropay-offers-api/) — Search and retrieve offers data
+- [AstroPay Onboarding API](https://apis.io/apis/astropay/astropay-onboarding-api/) — Operations for onboarding wizards
+- [AstroPay Pay codes API](https://apis.io/apis/astropay/astropay-pay-codes-api/) — Reference list of standard US payroll pay codes used during partner onboarding to map internal codes to HiBob identifiers.
+- [AstroPay Pay cycles API](https://apis.io/apis/astropay/astropay-pay-cycles-api/) — Discover pay cycles for an employer, fetch a single cycle by ID, and list its paychecks.
+- [AstroPay People API](https://apis.io/apis/astropay/astropay-people-api/) — Operations for managing people and employee records
+- [AstroPay Projects API](https://apis.io/apis/astropay/astropay-projects-api/) — Operations for managing attendance projects, tasks and clients
+- [AstroPay Provider integrations API](https://apis.io/apis/astropay/astropay-provider-integrations-api/) — Register and remove partner LMS integrations, manage training content, and submit xAPI progress statements
+- [AstroPay Reports API](https://apis.io/apis/astropay/astropay-reports-api/) — The Reports API from AstroPay, for reports.
+- [AstroPay Retirement Partners Webhooks API](https://apis.io/apis/astropay/astropay-retirement-partners-webhooks-api/) — Server-to-partner webhooks fired when US Payroll events occur (e.g. a pay cycle is paid).
+- [AstroPay Skills API](https://apis.io/apis/astropay/astropay-skills-api/) — Manage a company's API-origin skills and read its proficiency levels.
+- [AstroPay Tasks API](https://apis.io/apis/astropay/astropay-tasks-api/) — Operations for managing tasks in Bob
+- [AstroPay Tasks Webhooks API](https://apis.io/apis/astropay/astropay-tasks-webhooks-api/) — Webhook events for task-related operations
+- [AstroPay Time off balance API](https://apis.io/apis/astropay/astropay-time-off-balance-api/) — Operations for managing time off balances
+- [AstroPay Time off policies API](https://apis.io/apis/astropay/astropay-time-off-policies-api/) — Operations for managing time off policies
+- [AstroPay Time off requests API](https://apis.io/apis/astropay/astropay-time-off-requests-api/) — Operations for managing time off requests
+- [AstroPay Time off Webhooks API](https://apis.io/apis/astropay/astropay-time-off-webhooks-api/) — Webhook events for time off request-related operations
+- [AstroPay Work locations API](https://apis.io/apis/astropay/astropay-work-locations-api/) — Operations for managing Work locations
+- [AstroPay Workforce Planning API](https://apis.io/apis/astropay/astropay-workforce-planning-api/) — Operations for managing workforce planning in Bob
+- [AstroPay Workforce Planning Webhooks API](https://apis.io/apis/astropay/astropay-workforce-planning-webhooks-api/) — Webhook events for workforce planning-related operations
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### Security (1)
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Astropay Webhooks](https://apis.io/asyncapis/astropay/astropay-webhooks/)
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [AstroPay Agentic Access](https://apis.io/agentic-access/astropay/astropay-agentic-access/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Astropay Context](https://apis.io/jsonld/astropay/astropay-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [AstroPay API Rules](https://apis.io/rules/astropay/astropay-rules/)
+
+#### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Astropay Domain Security](https://apis.io/security/astropay/astropay-domain-security/)
+- [AstroPay Authentication](https://apis.io/security/astropay/astropay-authentication/)
+- [AstroPay Domain Security](https://apis.io/security/astropay/astropay-domain-security/)
 
 ## Where to find this API
 
@@ -115,12 +183,14 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Support](https://business-support.astropay.com/)
 - [Changelog](https://developers.astropay.com/api/)
 - [Blog](https://www.astropay.com/blog)
+- [Terms of service](https://www.astropay.com/terms-and-conditions)
+- [Privacy policy](https://www.astropay.com/privacy-policy)
 - [GitHub](https://github.com/astropay)
 - [Status](https://status.astropay.com)
 
 ## API Evangelist rating
 
-**Kin Score 16.6** — emerging · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 16.6** — emerging · rubric 0.25.0 · scored 2026-10-23
 
 | Facet | Score |
 |---|---|
@@ -154,6 +224,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
 
 **Regulatory alignment 10.7** — Payments
 
