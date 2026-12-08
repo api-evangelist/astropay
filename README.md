@@ -154,6 +154,37 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [AstroPay Agentic Access](https://apis.io/agentic-access/astropay/astropay-agentic-access/)
 
+#### JSON Schema (120)
+
+The data models the API reads and writes.
+
+- [ActualPaymentsSearchRequest](https://apis.io/schemas/astropay/astropay-actual-payments-search-request/)
+- [AddDocument](https://apis.io/schemas/astropay/astropay-add-document/)
+- [AdjustmentRequest](https://apis.io/schemas/astropay/astropay-adjustment-request/)
+- [ApplicationFormAnswerSearchRequest](https://apis.io/schemas/astropay/astropay-application-form-answer-search-request/)
+- [ApplicationFormAnswerSearchResponse](https://apis.io/schemas/astropay/astropay-application-form-answer-search-response/)
+- [ApplicationSearchRequest](https://apis.io/schemas/astropay/astropay-application-search-request/)
+- [ApplicationSearchResponse](https://apis.io/schemas/astropay/astropay-application-search-response/)
+- [ArchiveSkillsInput](https://apis.io/schemas/astropay/astropay-archive-skills-input/)
+- [AttendanceSummarySearchRequest](https://apis.io/schemas/astropay/astropay-attendance-summary-search-request/)
+- [BalanceResult](https://apis.io/schemas/astropay/astropay-balance-result/)
+- [BankAccountsEntry](https://apis.io/schemas/astropay/astropay-bank-accounts-entry/)
+- [BulkCustomTableResponse](https://apis.io/schemas/astropay/astropay-bulk-custom-table-response/)
+- [BulkDeductionMutationBody](https://apis.io/schemas/astropay/astropay-bulk-deduction-mutation-body/)
+- [BulkDeductionMutationOutput](https://apis.io/schemas/astropay/astropay-bulk-deduction-mutation-output/)
+- [BulkRightToWorkTableResponse](https://apis.io/schemas/astropay/astropay-bulk-right-to-work-table-response/)
+- [CandidateEducationSearchRequest](https://apis.io/schemas/astropay/astropay-candidate-education-search-request/)
+- [CandidateExperienceSearchRequest](https://apis.io/schemas/astropay/astropay-candidate-experience-search-request/)
+- [CandidateProfessionalAssociationsMembershipsSearchRequest](https://apis.io/schemas/astropay/astropay-candidate-professional-associations-memberships-search-request/)
+- [CandidateQualificationsLicensesSearchRequest](https://apis.io/schemas/astropay/astropay-candidate-qualifications-licenses-search-request/)
+- [CandidateSearchRequest](https://apis.io/schemas/astropay/astropay-candidate-search-request/)
+- [CandidateVolunteerExperienceSearchRequest](https://apis.io/schemas/astropay/astropay-candidate-volunteer-experience-search-request/)
+- [ClientSearchRequest](https://apis.io/schemas/astropay/astropay-client-search-request/)
+- [ClientSearchResponse](https://apis.io/schemas/astropay/astropay-client-search-response/)
+- [ClockInRequestBody](https://apis.io/schemas/astropay/astropay-clock-in-request-body/)
+- [CreateApplicantInput](https://apis.io/schemas/astropay/astropay-create-applicant-input/)
+- …and 95 more published on APIs.io
+
 #### JSON-LD (1)
 
 Linked-data contexts for the provider's vocabulary.
@@ -180,6 +211,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Website](https://www.astropay.com)
 - [Documentation](https://developers.astropay.com/docs/platform/introduction)
 - [Getting started](https://developers.astropay.com/docs/platform/introduction)
+- [API reference](https://developers.astropay.com/)
 - [Support](https://business-support.astropay.com/)
 - [Changelog](https://developers.astropay.com/api/)
 - [Blog](https://www.astropay.com/blog)
@@ -190,18 +222,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 16.6** — emerging · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 16.1** — emerging · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 62.5 |
+| Discoverability | 69.6 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
-| Operational transparency | 18.4 |
+| Operational transparency | 19.0 |
 | Developer ergonomics | 33.3 |
-| Access clarity | 13.2 |
+| Access clarity | 10.6 |
 
-**Agent readiness 9.3** — agent-aware
+**Agent readiness 6.2** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -214,7 +246,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Error Semantics | documented (partial credit) |
 | OpenAPI Examples | — |
 | Rate Limit Signal | — |
-| Event Surface Described | unknown |
+| Event Surface Described | documented (partial credit) |
 | Agent Skills | — |
 | Well Known Catalog | — |
 | Consent Identity | — |
@@ -226,8 +258,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 10.7** — Payments
+**Regulatory alignment 5.4** — Payments
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/astropay/](https://apis.io/providers/astropay/).
 
